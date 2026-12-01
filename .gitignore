@@ -1,0 +1,18 @@
+# Büyük veri ve ağırlıklar
+data/
+weights/*
+!weights/SOURCES.md
+
+# Eğitim çıktıları: loglar ve metrikler git'e girer, model dosyaları girmez
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+
+# Python
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+
+settings.json

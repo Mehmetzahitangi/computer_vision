@@ -1,0 +1,26 @@
+# PyTorch bu dosyada YOK: GPU sürümüyle ayrıca kurulur
+
+# Modeller
+ultralytics
+-e ./third_party/rf-detr
+
+# Tespit ve takip yardımcıları
+supervision
+sahi
+
+# Değerlendirme (iki model aynı metrikle)
+pycocotools
+
+# Dışa aktarma ve gecikme ölçümü
+onnx
+onnxruntime-gpu
+
+# Görüntü, veri, görselleştirme
+opencv-python
+pillow
+numpy
+pandas
+matplotlib
+tensorboard
+pyyaml
+tqdm
